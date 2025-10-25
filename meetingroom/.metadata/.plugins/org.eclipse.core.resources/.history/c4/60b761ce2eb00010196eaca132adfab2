@@ -1,0 +1,7 @@
+package com.officebooking.meetingroom.model;
+
+
+
+public class User {
+
+}

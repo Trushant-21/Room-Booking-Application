@@ -1,0 +1,5 @@
+package com.officebooking.meetingroom.repository;
+
+public interface BookingRepository {
+
+}
